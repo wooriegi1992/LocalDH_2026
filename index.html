@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동래에서 부산으로: 공간과 권력의 이동</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            scroll-behavior: smooth;
+        }
+        .navy-bg { background-color: #001f3f; }
+        .navy-text { color: #001f3f; }
+        .accent-gold { color: #c5a059; }
+        .section-padding { padding: 5rem 1rem; }
+        
+        header {
+            background: linear-gradient(rgba(0, 31, 63, 0.9), rgba(0, 31, 63, 0.9)), 
+                        url('https://images.unsplash.com/photo-1578301978018-3005759f48f7?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+
+        nav {
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .card {
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-5px); }
+
+        .timeline-line {
+            width: 2px;
+            background: #001f3f;
+            position: absolute;
+            left: 50%;
+            height: 100%;
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 내비게이션 -->
+    <nav class="fixed top-0 w-full z-50 navy-bg text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-xl font-bold accent-gold">Busan DH Project</div>
+            <div class="hidden md:flex space-x-6 text-sm">
+                <a href="#intro" class="hover:text-blue-300 transition">개요</a>
+                <a href="#catalyst" class="hover:text-blue-300 transition">개항</a>
+                <a href="#infra" class="hover:text-blue-300 transition">인프라</a>
+                <a href="#reform" class="hover:text-blue-300 transition">행정개편</a>
+                <a href="#comparison" class="hover:text-blue-300 transition">비교분석</a>
+                <a href="#ontology" class="hover:text-blue-300 transition">데이터 인문학</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 -->
+    <header id="intro" class="h-screen flex flex-col justify-center items-center text-center text-white px-4">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">동래에서 부산으로:<br>공간과 권력의 이동</h1>
+        <p class="text-xl md:text-2xl font-light mb-8 max-w-2xl">고지도에서 데이터 노드로 읽어내는 식민지 근대 도시의 탄생</p>
+        <div class="w-16 h-1 bg-[#c5a059] mb-8"></div>
+        <p class="text-lg">발표자: 이무현 (디지털 인문학 연구원)</p>
+        <a href="#catalyst" class="mt-12 animate-bounce">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </a>
+    </header>
+
+    <!-- 권력의 이동 개요 -->
+    <section class="section-padding max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold navy-text mb-6">권력의 무게중심 이동: 내륙에서 해안으로</h2>
+                <div class="space-y-4">
+                    <div class="p-6 card">
+                        <h3 class="font-bold text-xl mb-2 text-blue-900">조선시대: 동래 (Inland)</h3>
+                        <p>행정, 사법, 군사의 중심지이자 전통적인 권력의 핵심 지역</p>
+                    </div>
+                    <div class="flex justify-center py-2">
+                        <svg class="w-8 h-8 navy-text" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 13l-7 7-7-7m14-8l-7 7-7-7"></path></svg>
+                    </div>
+                    <div class="p-6 card border-t-4 border-blue-900">
+                        <h3 class="font-bold text-xl mb-2 text-blue-900">근대: 부산항 (Coast)</h3>
+                        <p>개항 이후 외교, 무역, 근대 인프라가 집결된 새로운 중심지</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-200 h-80 rounded-xl flex items-center justify-center italic text-gray-500">
+                [지도: 동래와 부산항의 위치 관계 이미지]
+            </div>
+        </div>
+    </section>
+
+    <!-- 개항과 조계지 -->
+    <section id="catalyst" class="section-padding bg-slate-100">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-center navy-text mb-12">변화의 촉매제: 개항과 조계지 (1876-1877)</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card p-8">
+                    <span class="text-sm font-bold navy-text">1876년 2월 27일</span>
+                    <h3 class="text-xl font-bold my-2">한일수호조규 (강화도 조약)</h3>
+                    <p class="text-gray-600">조선의 개항: 부산, 원산, 인천 개항의 시작을 알리는 기점</p>
+                </div>
+                <div class="card p-8">
+                    <span class="text-sm font-bold navy-text">1877년 1월 30일</span>
+                    <h3 class="text-xl font-bold my-2">부산구 조계 조약</h3>
+                    <p class="text-gray-600">최초의 외국 조계 조약 체결. 초량왜관 부지에 일본인 전용 거주지 형성 및 경제적 침투의 교두보 마련</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 매축과 철도망 -->
+    <section id="infra" class="section-padding max-w-7xl mx-auto">
+        <h2 class="text-3xl font-bold text-center navy-text mb-12">대지의 재편: 매축과 철도망 (1898-1905)</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-bold mb-6 border-l-4 border-blue-900 pl-4">부산항 매축 공사</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="bg-blue-900 text-white rounded-full p-1 mr-3 mt-1">✓</span>
+                        <p>산지가 많은 부산의 지형적 한계 극복</p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="bg-blue-900 text-white rounded-full p-1 mr-3 mt-1">✓</span>
+                        <p>1898년부터 1905년까지 단계별 매축을 통한 해안선 변화</p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="bg-blue-900 text-white rounded-full p-1 mr-3 mt-1">✓</span>
+                        <p>대규모 시가지 조성을 위한 물리적 기반 마련</p>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold mb-6 border-l-4 border-blue-900 pl-4">경부선 개통 (1905.1.1)</h3>
+                <p class="mb-4">서울과 부산(초량역)을 연결하는 철도망 완성.</p>
+                <div class="p-6 bg-blue-50 rounded-lg border border-blue-100">
+                    <p class="font-bold text-blue-900 text-lg">해양(항만) + 내륙(철도)</p>
+                    <p class="text-gray-600 italic">"식민지 수탈과 통제를 위한 완벽한 물류 네트워크의 완성"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 부군면 통폐합 -->
+    <section id="reform" class="section-padding bg-navy text-white navy-bg">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8 accent-gold">도시와 농촌의 분리: 근대 항만 도시의 완성 (1914)</h2>
+            <p class="text-lg mb-12 leading-relaxed">
+                1914년 '부군면 통폐합'을 통해 부산부는 항만과 상업 기능 중심으로 축소·개편되었고,<br>
+                동래군은 주변 농촌 지역으로 통합되었습니다.
+            </p>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="p-6 border border-white/20 rounded-lg">
+                    <h4 class="font-bold text-xl mb-2">부산부</h4>
+                    <p class="text-gray-300">핵심 기능 중심 (자본/권력 집중)</p>
+                </div>
+                <div class="p-6 border border-white/20 rounded-lg">
+                    <h4 class="font-bold text-xl mb-2">동래군</h4>
+                    <p class="text-gray-300">배후지 기능 (농촌 지역)</p>
+                </div>
+            </div>
+            <p class="mt-12 text-sm italic opacity-70">자본과 권력이 집중되는 항만과 이를 보조하는 배후지를 철저히 분리한 구조적 재편</p>
+        </div>
+    </section>
+
+    <!-- 비교 분석 테이블 -->
+    <section id="comparison" class="section-padding max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center navy-text mb-12">전통의 동래 vs 근대의 부산항</h2>
+        <div class="overflow-x-auto">
+            <table class="w-full border-collapse card">
+                <thead>
+                    <tr class="navy-bg text-white">
+                        <th class="p-4 text-left">비교 기준</th>
+                        <th class="p-4 text-left">동래 (전통)</th>
+                        <th class="p-4 text-left">부산 (근대)</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y">
+                    <tr>
+                        <td class="p-4 font-bold bg-slate-50">공간적 중심</td>
+                        <td class="p-4">내륙 (동헌)</td>
+                        <td class="p-4">해안 (부산부청, 세관, 역)</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 font-bold bg-slate-50">주요 기능</td>
+                        <td class="p-4">종합 행정·사법·군사</td>
+                        <td class="p-4">무역·교통·금융 분화</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 font-bold bg-slate-50">지배 네트워크</td>
+                        <td class="p-4">조선 정부 (수직 구조)</td>
+                        <td class="p-4">일본제국 정부 (기능적 특화)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 근대 건축물 -->
+    <section class="section-padding bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center navy-text mb-12">식민지 근대성을 구축한 건축물들</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="card p-6 text-center">
+                    <div class="h-12 w-12 navy-bg text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">법</div>
+                    <h4 class="font-bold mb-2">부산지방법원</h4>
+                    <p class="text-xs text-gray-500">사법 권력의 상징</p>
+                </div>
+                <div class="card p-6 text-center">
+                    <div class="h-12 w-12 navy-bg text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">역</div>
+                    <h4 class="font-bold mb-2">부산역</h4>
+                    <p class="text-xs text-gray-500">교통과 물류의 심장</p>
+                </div>
+                <div class="card p-6 text-center">
+                    <div class="h-12 w-12 navy-bg text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">신</div>
+                    <h4 class="font-bold mb-2">부산우편국</h4>
+                    <p class="text-xs text-gray-500">통신 체계의 중추</p>
+                </div>
+                <div class="card p-6 text-center">
+                    <div class="h-12 w-12 navy-bg text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">금</div>
+                    <h4 class="font-bold mb-2">조선은행</h4>
+                    <p class="text-xs text-gray-500">금융 지배 구조</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 온톨로지 및 지식그래프 -->
+    <section id="ontology" class="section-padding max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="bg-navy p-8 rounded-2xl navy-bg text-white">
+                <h2 class="text-3xl font-bold mb-6 accent-gold">디지털 인문학:<br>온톨로지 기반 지식그래프</h2>
+                <p class="mb-8 opacity-80">건축물, 장소, 기관, 기능 간의 '관계'를 구조화하여 도시 형성 과정의 이면에 숨겨진 권력 구조를 시각화합니다.</p>
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between border-b border-white/10 pb-2">
+                        <span>1. 건축물 (Object)</span>
+                        <span class="text-blue-300">예: 부산역</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-2">
+                        <span>2. 장소 (Place)</span>
+                        <span class="text-blue-300">예: 동구 위치</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-2">
+                        <span>3. 기능 (Function)</span>
+                        <span class="text-blue-300">예: 교통 담당</span>
+                    </div>
+                    <div class="flex justify-between border-b border-white/10 pb-2">
+                        <span>4. 기관 (Institution)</span>
+                        <span class="text-blue-300">예: 일본제국 정부 소속</span>
+                    </div>
+                </div>
+            </div>
+            <div class="relative h-96 flex items-center justify-center overflow-hidden">
+                <!-- 단순화된 네트워크 그래픽 효과 -->
+                <div class="absolute w-64 h-64 border-2 border-dashed border-blue-900 rounded-full animate-spin-slow"></div>
+                <div class="absolute w-40 h-40 border-2 border-blue-900 rounded-full"></div>
+                <div class="z-10 bg-blue-900 text-white p-4 rounded-lg font-bold">일본제국 정부</div>
+                <div class="absolute top-10 right-10 p-2 card text-xs">부산세관</div>
+                <div class="absolute bottom-10 left-10 p-2 card text-xs">부산지방법원</div>
+                <div class="absolute top-1/2 left-0 p-2 card text-xs">조선은행</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 결론 -->
+    <footer class="navy-bg text-white py-20 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8">공간의 재편은 곧 권력의 재편이다</h2>
+            <div class="grid md:grid-cols-3 gap-8 text-left text-sm opacity-80 mb-12">
+                <div>
+                    <h4 class="font-bold mb-2 text-white">1. 지형의 극복과 설계</h4>
+                    <p>철저히 의도된 식민주의적 공간 기획</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2 text-white">2. 기능의 해체와 근대화</h4>
+                    <p>효율적 수탈과 통제를 위한 근대 인프라 대체</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-2 text-white">3. 디지털 인문학의 가치</h4>
+                    <p>데이터를 통해 증명된 '권력의 중력'</p>
+                </div>
+            </div>
+            <p class="text-gray-400 text-sm">© 2024 Digital Humanities Research - Lee Mu-hyeon</p>
+        </div>
+    </footer>
+
+    <style>
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-spin-slow {
+            animation: spin-slow 12s linear infinite;
+        }
+    </style>
+
+    <script>
+        // 간단한 스크롤 애니메이션이나 상호작용이 필요한 경우 추가
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
